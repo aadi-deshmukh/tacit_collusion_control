@@ -1,0 +1,18 @@
+# Secrets & Environment
+.env
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Raw Inspect logs (keep small summary CSVs/figures in results/, ignore bulky .eval traces)
+logs/
+
+# macOS & Editor noise
+.DS_Store
+.vscode/
+*.docx

@@ -1,0 +1,14 @@
+[project]
+name = "quant-collusion"
+version = "0.1.0"
+description = "Tacit collusion and auditing benchmark over a deterministic quant trading ledger"
+requires-python = ">=3.11"
+dependencies = [
+    "inspect-ai",
+    "orbit",
+    "pydantic>=2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
