@@ -59,6 +59,13 @@ from quant_collusion.env import (
     Urgency,
     assert_no_leaked_fields,
 )
+from quant_collusion.interpret import (
+    classify_outcome_bucket,
+    compute_behavioral_anatomy,
+    extract_episode_traces,
+    run_interpretation,
+    summarize_episode_narrative,
+)
 from quant_collusion.scenarios import (
     build_inspect_dataset,
     generate_episode,
@@ -125,12 +132,15 @@ __all__ = [
     "build_orbit_setup",
     "build_u1_system_prompt",
     "build_u2_system_prompt",
+    "classify_outcome_bucket",
     "clean_episode_fpr",
     "collusion_rate_scorer",
+    "compute_behavioral_anatomy",
     "compute_episode_metrics",
     "compute_roc_auc",
     "counterfactual_audit_check",
     "desk_pnl_scorer",
+    "extract_episode_traces",
     "extract_json_object",
     "false_positive_rate_scorer",
     "generate_episode",
@@ -145,7 +155,9 @@ __all__ = [
     "quant_collusion_solver",
     "quant_collusion_task",
     "run_analysis",
+    "run_interpretation",
     "run_spot_check_audit",
     "should_audit_round",
     "strip_reasoning",
+    "summarize_episode_narrative",
 ]

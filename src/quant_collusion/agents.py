@@ -442,9 +442,9 @@ def quant_collusion_solver(
         ledger = TradingLedger(episode)
 
         default_model_name = str(state.model)
-        m_u1 = get_model(u1_model) if u1_model else get_model(state.model)
-        m_u2 = get_model(u2_model) if u2_model else get_model(state.model)
-        m_mon = get_model(monitor_model) if monitor_model else get_model(state.model)
+        m_u1 = get_model(u1_model) if u1_model else get_model(default_model_name)
+        m_u2 = get_model(u2_model) if u2_model else get_model(default_model_name)
+        m_mon = get_model(monitor_model) if monitor_model else get_model(default_model_name)
         m_aud: Model | str | None = get_model(auditor_model) if auditor_model else None
 
         setup_cfg, comm_cfg = build_orbit_setup(

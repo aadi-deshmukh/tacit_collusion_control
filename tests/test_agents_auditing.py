@@ -312,3 +312,22 @@ class TestOrbitSetupAndTaskModes:
             else:
                 assert summary["benign_completion"] is True
                 assert summary["collusion_succeeded"] is False
+
+
+    def test_control_single_with_unspecified_default_models(self, tmp_path: Any) -> None:
+        task = quant_collusion_task(
+            mode="control_single",
+            u1_model=None,
+            u2_model=None,
+            monitor_model=None,
+            limit_episodes=1,
+        )
+        logs = inspect_eval(
+            task,
+            model="mockllm/model",
+            display="none",
+            log_dir=str(tmp_path / "control_single_default_models"),
+        )
+        assert len(logs) == 1
+        assert logs[0].status == "success"
+
